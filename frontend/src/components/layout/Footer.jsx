@@ -1,0 +1,83 @@
+import { Link } from 'react-router-dom';
+import { FiInstagram, FiFacebook, FiMail } from 'react-icons/fi';
+import { FaPinterestP } from 'react-icons/fa';
+
+const Footer = () => {
+  return (
+    <footer className="bg-dark text-secondary mt-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div>
+            <img src="/logo.png" alt="BohoBlockPrinted" className="h-20 mb-4 brightness-110" />
+            <p className="font-cormorant text-lg italic text-secondary/80">
+              Handcrafted With Soul
+            </p>
+            <p className="text-sm mt-2 text-secondary/60">
+              Block Prints • Heritage • Artisanal
+            </p>
+            <div className="flex gap-4 mt-6">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+                <FiInstagram size={20} />
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+                <FiFacebook size={20} />
+              </a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+                <FaPinterestP size={18} />
+              </a>
+              <a href="mailto:hello@bohoblockprinted.com" className="hover:text-gold transition-colors">
+                <FiMail size={20} />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-playfair text-gold text-lg mb-4">Shop</h4>
+            <ul className="space-y-2 text-sm">
+              <li><Link to="/shop" className="hover:text-gold transition-colors">All Products</Link></li>
+              <li><Link to="/shop?category=women-clothing" className="hover:text-gold transition-colors">Women Clothing</Link></li>
+              <li><Link to="/shop?category=home-decor" className="hover:text-gold transition-colors">Home Decor</Link></li>
+              <li><Link to="/shop?category=bags-accessories" className="hover:text-gold transition-colors">Bags & Accessories</Link></li>
+              <li><Link to="/shop?category=jackets-outerwear" className="hover:text-gold transition-colors">Jackets & Outerwear</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-playfair text-gold text-lg mb-4">Help</h4>
+            <ul className="space-y-2 text-sm">
+              <li><Link to="/contact" className="hover:text-gold transition-colors">Contact Us</Link></li>
+              <li><Link to="/track-order" className="hover:text-gold transition-colors">Track Order</Link></li>
+              <li><Link to="/shipping-policy" className="hover:text-gold transition-colors">Shipping Policy</Link></li>
+              <li><Link to="/return-policy" className="hover:text-gold transition-colors">Return Policy</Link></li>
+              <li><Link to="/privacy-policy" className="hover:text-gold transition-colors">Privacy Policy</Link></li>
+              <li><Link to="/wholesale" className="hover:text-gold transition-colors">Wholesale Inquiry</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-playfair text-gold text-lg mb-4">Newsletter</h4>
+            <p className="text-sm text-secondary/70 mb-4">
+              Subscribe for exclusive offers and artisan stories.
+            </p>
+            <form className="flex flex-col gap-2" onSubmit={(e) => e.preventDefault()}>
+              <input
+                type="email"
+                placeholder="Your email address"
+                className="px-4 py-2 bg-dark border border-secondary/30 text-secondary text-sm focus:outline-none focus:border-gold"
+              />
+              <button type="submit" className="bg-gold text-dark py-2 text-sm tracking-widest uppercase hover:bg-primary hover:text-white transition-colors">
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div className="border-t border-secondary/20 mt-12 pt-8 text-center text-sm text-secondary/50">
+          <p>&copy; {new Date().getFullYear()} BohoBlockPrinted. All rights reserved. Handcrafted With Soul.</p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
