@@ -1,9 +1,10 @@
 import SEO from '../components/common/SEO';
+import { pageSEO } from '../utils/seo';
 import { motion } from 'framer-motion';
 
 const About = () => (
   <>
-    <SEO title="About Us" description="Learn about BohoBlockPrinted - our heritage, craftsmanship, and commitment to ethical handmade block print products from Jaipur, India." url="/about" />
+    <SEO {...pageSEO.about} />
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center mb-16">
         <img src="/logo.png" alt="BohoBlockPrinted" className="h-32 mx-auto mb-8" />
@@ -19,9 +20,15 @@ const About = () => (
           with contemporary bohemian aesthetics.
         </p>
         <p>
-          Our journey began with a simple vision: to bring the beauty of handcrafted block prints 
-          to discerning souls around the world. From luxurious cotton kaftans to artisanal home 
-          decor, every product is a testament to slow fashion and mindful living.
+          Our journey began with a simple vision: to bring the beauty of indian block print 
+          to discerning souls around the world. From luxurious cotton kaftans and quilted jackets 
+          to cotton duvet covers and artisanal home decor, every product is a testament to slow 
+          fashion, bohemian fashion, and mindful living.
+        </p>
+        <p>
+          Whether you&apos;re dressing for a beach getaway in our resort wear and beachwear, or 
+          curating a soulful home with handmade home decor, BohoBlockPrinted offers pieces that 
+          celebrate heritage craftsmanship and contemporary boho clothing style.
         </p>
         <p>
           We work directly with skilled artisans, ensuring fair wages and preserving traditional 

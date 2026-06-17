@@ -1,6 +1,7 @@
 import { useForm } from 'react-hook-form';
 import toast from 'react-hot-toast';
 import SEO from '../components/common/SEO';
+import { pageSEO } from '../utils/seo';
 import { FiMail, FiPhone, FiMapPin } from 'react-icons/fi';
 
 const Contact = () => {
@@ -13,7 +14,7 @@ const Contact = () => {
 
   return (
     <>
-      <SEO title="Contact Us" url="/contact" />
+      <SEO {...pageSEO.contact} />
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-16">
         <div className="text-center mb-12">
           <h1 className="font-playfair text-4xl text-dark mb-2">Get in Touch</h1>

@@ -28,8 +28,9 @@ const Hero = () => {
             <span className="text-gold italic">With Soul</span>
           </h1>
           <p className="font-cormorant text-xl text-dark/70 mb-8 max-w-md leading-relaxed">
-            Discover artisanal block prints from the heart of Jaipur. 
-            Each piece tells a story of heritage, craftsmanship, and timeless elegance.
+            Discover artisanal indian block print from the heart of Jaipur. 
+            Boho clothing, cotton kaftans, resort wear, beachwear, and handmade home decor — 
+            each piece tells a story of heritage, craftsmanship, and timeless elegance.
           </p>
           <div className="flex flex-wrap gap-4">
             <Link to="/shop" className="btn-primary">Shop Collection</Link>

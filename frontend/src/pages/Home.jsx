@@ -7,6 +7,8 @@ import CustomerReviews from '../components/home/CustomerReviews';
 import InstagramGallery from '../components/home/InstagramGallery';
 import Newsletter from '../components/home/Newsletter';
 import api from '../utils/api';
+import ShippingInfo from '../components/common/ShippingInfo';
+import { pageSEO } from '../utils/seo';
 
 const fallbackProducts = [
   { _id: '1', title: 'Jaipur Sunset Kaftan', slug: 'jaipur-sunset-kaftan', price: 3499, compareAtPrice: 4499, subcategory: 'Kaftans', isNewArrival: true, images: [{ url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80' }] },
@@ -34,9 +36,7 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="BohoBlockPrinted - Luxury Handcrafted Block Print Clothing & Home Decor"
-        description="Discover luxury bohemian block print clothing, cotton kaftans, resort wear, and handmade home decor. Ethically crafted in India. Handcrafted With Soul."
-        url="/"
+        {...pageSEO.home}
         schema={{
           '@context': 'https://schema.org',
           '@type': 'WebSite',
@@ -54,6 +54,7 @@ const Home = () => {
           <ProductSlider title="New Arrivals" subtitle="Fresh from our artisans" products={products.newArrivals?.length ? products.newArrivals : fallbackProducts} />
         </>
       )}
+      <ShippingInfo />
       <CustomerReviews />
       <InstagramGallery />
       <Newsletter />

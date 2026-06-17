@@ -4,6 +4,8 @@ import AdminLayout from './components/admin/AdminLayout';
 import ProtectedRoute from './components/auth/ProtectedRoute';
 import Home from './pages/Home';
 import Shop from './pages/Shop';
+import NewArrivals from './pages/NewArrivals';
+import BestSellers from './pages/BestSellers';
 import ProductDetail from './pages/ProductDetail';
 import Cart from './pages/Cart';
 import Auth from './pages/Auth';
@@ -47,6 +49,8 @@ function App() {
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="shop" element={<Shop />} />
+        <Route path="new-arrivals" element={<NewArrivals />} />
+        <Route path="best-sellers" element={<BestSellers />} />
         <Route path="product/:slug" element={<ProductDetail />} />
         <Route path="cart" element={<Cart />} />
         <Route path="auth" element={<Auth />} />

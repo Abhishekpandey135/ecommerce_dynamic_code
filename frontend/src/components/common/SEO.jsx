@@ -1,9 +1,10 @@
 import { Helmet } from 'react-helmet-async';
+import { SITE_KEYWORDS } from '../../utils/seo';
 
 const SEO = ({
   title = 'BohoBlockPrinted',
   description = 'Luxury handcrafted block print clothing and home decor. Discover artisanal boho fashion, cotton kaftans, resort wear, and handmade home decor. Handcrafted With Soul.',
-  keywords = 'boho clothing, hand block print, cotton kaftan, bohemian fashion, beachwear, resort wear',
+  keywords = SITE_KEYWORDS,
   image = '/logo.png',
   url,
   type = 'website',

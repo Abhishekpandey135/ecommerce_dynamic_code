@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import SEO from '../components/common/SEO';
 import ProductCard from '../components/products/ProductCard';
 import api from '../utils/api';
+import { pageSEO } from '../utils/seo';
 
 const sortOptions = [
   { value: 'newest', label: 'Newest' },
@@ -58,7 +59,7 @@ const Shop = () => {
 
   return (
     <>
-      <SEO title="Shop" description="Browse our luxury handcrafted block print collection. Cotton kaftans, resort wear, home decor and more." url="/shop" />
+      <SEO {...pageSEO.shop} />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
         <div className="text-center mb-12">

@@ -13,7 +13,10 @@ const Footer = () => {
               Handcrafted With Soul
             </p>
             <p className="text-sm mt-2 text-secondary/60">
-              Block Prints • Heritage • Artisanal
+              Boho Clothing · Hand Block Print · Bohemian Fashion
+            </p>
+            <p className="text-xs mt-3 text-secondary/50 leading-relaxed">
+              Worldwide Shipping · Express Available · Processing 1–3 Business Days
             </p>
             <div className="flex gap-4 mt-6">
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
@@ -35,27 +38,32 @@ const Footer = () => {
             <h4 className="font-playfair text-gold text-lg mb-4">Shop</h4>
             <ul className="space-y-2 text-sm">
               <li><Link to="/shop" className="hover:text-gold transition-colors">All Products</Link></li>
+              <li><Link to="/new-arrivals" className="hover:text-gold transition-colors">New Arrivals</Link></li>
+              <li><Link to="/best-sellers" className="hover:text-gold transition-colors">Best Sellers</Link></li>
               <li><Link to="/shop?category=women-clothing" className="hover:text-gold transition-colors">Women Clothing</Link></li>
               <li><Link to="/shop?category=home-decor" className="hover:text-gold transition-colors">Home Decor</Link></li>
-              <li><Link to="/shop?category=bags-accessories" className="hover:text-gold transition-colors">Bags & Accessories</Link></li>
               <li><Link to="/shop?category=jackets-outerwear" className="hover:text-gold transition-colors">Jackets & Outerwear</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-playfair text-gold text-lg mb-4">Help</h4>
+            <h4 className="font-playfair text-gold text-lg mb-4">Company</h4>
             <ul className="space-y-2 text-sm">
+              <li><Link to="/about" className="hover:text-gold transition-colors">About Us</Link></li>
               <li><Link to="/contact" className="hover:text-gold transition-colors">Contact Us</Link></li>
-              <li><Link to="/track-order" className="hover:text-gold transition-colors">Track Order</Link></li>
-              <li><Link to="/shipping-policy" className="hover:text-gold transition-colors">Shipping Policy</Link></li>
-              <li><Link to="/return-policy" className="hover:text-gold transition-colors">Return Policy</Link></li>
-              <li><Link to="/privacy-policy" className="hover:text-gold transition-colors">Privacy Policy</Link></li>
               <li><Link to="/wholesale" className="hover:text-gold transition-colors">Wholesale Inquiry</Link></li>
+              <li><Link to="/track-order" className="hover:text-gold transition-colors">Track Your Order</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-playfair text-gold text-lg mb-4">Newsletter</h4>
+            <h4 className="font-playfair text-gold text-lg mb-4">Policies</h4>
+            <ul className="space-y-2 text-sm">
+              <li><Link to="/shipping-policy" className="hover:text-gold transition-colors">Shipping Policy</Link></li>
+              <li><Link to="/return-policy" className="hover:text-gold transition-colors">Return Policy</Link></li>
+              <li><Link to="/privacy-policy" className="hover:text-gold transition-colors">Privacy Policy</Link></li>
+            </ul>
+            <h4 className="font-playfair text-gold text-lg mb-4 mt-8">Newsletter</h4>
             <p className="text-sm text-secondary/70 mb-4">
               Subscribe for exclusive offers and artisan stories.
             </p>

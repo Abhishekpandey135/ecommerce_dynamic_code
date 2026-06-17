@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Pagination, Autoplay } from 'swiper/modules';
 import ProductCard from '../products/ProductCard';
@@ -5,14 +6,31 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
+const viewAllPaths = {
+  'Best Sellers': '/best-sellers',
+  'New Arrivals': '/new-arrivals',
+  'Trending Now': '/shop?sort=popular',
+};
+
 const ProductSlider = ({ title, subtitle, products = [] }) => {
   if (!products.length) return null;
+  const viewAllPath = viewAllPaths[title];
 
   return (
     <section className="py-16 px-4 sm:px-6">
       <div className="max-w-7xl mx-auto">
-        <h2 className="section-title">{title}</h2>
-        {subtitle && <p className="section-subtitle">{subtitle}</p>}
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-2">
+          <div>
+            <h2 className="section-title !mb-0">{title}</h2>
+            {subtitle && <p className="section-subtitle !mb-0 mt-2">{subtitle}</p>}
+          </div>
+          {viewAllPath && (
+            <Link to={viewAllPath} className="text-sm tracking-widest uppercase text-primary hover:text-gold transition-colors text-center sm:text-right">
+              View All
+            </Link>
+          )}
+        </div>
+        <div className="mb-8" />
 
         <Swiper
           modules={[Navigation, Pagination, Autoplay]}
