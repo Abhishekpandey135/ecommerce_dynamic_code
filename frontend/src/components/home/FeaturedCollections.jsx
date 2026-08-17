@@ -13,19 +13,19 @@ const collections = [
 
 const FeaturedCollections = () => {
   return (
-    <section className="py-20 px-4 sm:px-6">
+    <section className="py-10 sm:py-20 px-3 sm:px-6">
       <div className="max-w-7xl mx-auto">
         <h2 className="section-title">Featured Collections</h2>
         <p className="section-subtitle">Curated for the discerning soul</p>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-4 md:gap-6">
           {collections.map((col, i) => (
             <motion.div
               key={col.slug}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.08 }}
+              transition={{ delay: Math.min(i * 0.06, 0.3) }}
             >
               <Link
                 to={`/shop?collection=${col.slug}`}
@@ -37,9 +37,9 @@ const FeaturedCollections = () => {
                   loading="lazy"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-dark/70 via-dark/20 to-transparent" />
-                <div className="absolute bottom-0 left-0 right-0 p-4 md:p-6">
-                  <h3 className="font-playfair text-white text-lg md:text-xl group-hover:text-gold transition-colors">
+                <div className="absolute inset-0 bg-gradient-to-t from-dark/75 via-dark/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-3 sm:p-4 md:p-6">
+                  <h3 className="font-playfair text-white text-sm sm:text-lg md:text-xl group-hover:text-gold transition-colors leading-snug">
                     {col.name}
                   </h3>
                 </div>

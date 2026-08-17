@@ -40,9 +40,9 @@ const Home = () => {
         schema={{
           '@context': 'https://schema.org',
           '@type': 'WebSite',
-          name: 'BohoBlockPrinted',
-          url: 'https://bohoblockprinted.com',
-          description: 'Luxury handcrafted block print clothing and home decor',
+          name: 'Maa Durga Collection',
+          url: 'https://maadurgacollection.com',
+          description: 'Premium ethnic wear crafted with devotion',
         }}
       />
       <Hero />

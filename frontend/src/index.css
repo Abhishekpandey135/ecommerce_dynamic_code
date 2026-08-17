@@ -5,44 +5,74 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
   }
   body {
     @apply font-poppins text-dark bg-background antialiased;
+    /* Prevent iOS zoom on input focus */
+    font-size: 16px;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-playfair;
   }
+  img {
+    @apply max-w-full;
+  }
 }
 
 @layer components {
+  .touch-target {
+    @apply min-w-[44px] min-h-[44px] p-2;
+  }
+
   .btn-primary {
-    @apply bg-primary text-white px-8 py-3 font-poppins text-sm tracking-widest uppercase
-           hover:bg-gold transition-all duration-300 shadow-luxury hover:shadow-gold;
+    @apply bg-primary text-white px-6 py-3.5 sm:px-8 sm:py-3 font-poppins text-xs sm:text-sm tracking-widest uppercase
+           hover:bg-gold active:bg-gold transition-all duration-300 shadow-luxury hover:shadow-gold
+           inline-flex items-center justify-center min-h-[48px] rounded-sm;
   }
   .btn-outline {
-    @apply border border-primary text-primary px-8 py-3 font-poppins text-sm tracking-widest uppercase
-           hover:bg-primary hover:text-white transition-all duration-300;
+    @apply border border-primary text-primary px-6 py-3.5 sm:px-8 sm:py-3 font-poppins text-xs sm:text-sm tracking-widest uppercase
+           hover:bg-primary hover:text-white active:bg-primary active:text-white transition-all duration-300
+           inline-flex items-center justify-center min-h-[48px] rounded-sm;
   }
   .btn-accent {
-    @apply bg-accent text-white px-8 py-3 font-poppins text-sm tracking-widest uppercase
-           hover:bg-primary transition-all duration-300;
+    @apply bg-accent text-white px-6 py-3.5 sm:px-8 sm:py-3 font-poppins text-xs sm:text-sm tracking-widest uppercase
+           hover:bg-primary active:bg-primary transition-all duration-300
+           inline-flex items-center justify-center min-h-[48px] rounded-sm;
   }
   .section-title {
-    @apply font-playfair text-3xl md:text-4xl text-dark text-center mb-2;
+    @apply font-playfair text-2xl sm:text-3xl md:text-4xl text-dark text-center mb-2;
   }
   .section-subtitle {
-    @apply font-cormorant text-lg text-primary text-center tracking-widest uppercase mb-12;
+    @apply font-cormorant text-base sm:text-lg text-primary text-center tracking-widest uppercase mb-8 sm:mb-12;
   }
   .card-luxury {
     @apply bg-white/60 backdrop-blur-sm rounded-sm shadow-luxury hover:shadow-luxury-lg
            transition-all duration-500 border border-secondary/30;
   }
   .input-luxury {
-    @apply w-full px-4 py-3 border border-secondary/50 bg-white/80 rounded-sm
-           focus:outline-none focus:border-primary transition-colors font-poppins text-sm;
+    @apply w-full px-4 py-3.5 border border-secondary/50 bg-white/80 rounded-sm
+           focus:outline-none focus:border-primary transition-colors font-poppins text-base sm:text-sm
+           min-h-[48px];
   }
   .skeleton {
     @apply animate-pulse bg-secondary/30 rounded;
+  }
+
+  /* Sticky mobile commerce bars */
+  .mobile-sticky-bar {
+    @apply fixed bottom-16 lg:bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md
+           border-t border-secondary/40 px-4 py-3
+           pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:pb-3
+           shadow-[0_-4px_20px_rgba(61,44,34,0.08)];
+  }
+}
+
+/* Hide swiper nav on small screens — swipe is primary */
+@media (max-width: 1023px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none !important;
   }
 }
 

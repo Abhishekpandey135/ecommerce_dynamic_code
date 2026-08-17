@@ -1,17 +1,17 @@
 import { Helmet } from 'react-helmet-async';
-import { SITE_KEYWORDS } from '../../utils/seo';
+import { SITE_KEYWORDS, SITE_NAME } from '../../utils/seo';
 
 const SEO = ({
-  title = 'BohoBlockPrinted',
-  description = 'Luxury handcrafted block print clothing and home decor. Discover artisanal boho fashion, cotton kaftans, resort wear, and handmade home decor. Handcrafted With Soul.',
+  title = SITE_NAME,
+  description = 'Maa Durga Collection — premium ethnic wear crafted with devotion. Traditional Indian clothing and divine beauty for every occasion.',
   keywords = SITE_KEYWORDS,
   image = '/logo.png',
   url,
   type = 'website',
   schema,
 }) => {
-  const fullTitle = title.includes('BohoBlockPrinted') ? title : `${title} | BohoBlockPrinted`;
-  const siteUrl = import.meta.env.VITE_SITE_URL || 'https://bohoblockprinted.com';
+  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  const siteUrl = import.meta.env.VITE_SITE_URL || 'https://maadurgacollection.com';
   const pageUrl = url ? `${siteUrl}${url}` : siteUrl;
 
   return (
@@ -25,7 +25,7 @@ const SEO = ({
       <meta property="og:image" content={`${siteUrl}${image}`} />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:type" content={type} />
-      <meta property="og:site_name" content="BohoBlockPrinted" />
+      <meta property="og:site_name" content={SITE_NAME} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={description} />

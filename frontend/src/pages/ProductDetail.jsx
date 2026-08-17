@@ -106,19 +106,19 @@ const ProductDetail = () => {
         }}
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
-        <div className="grid lg:grid-cols-2 gap-12">
-          <div>
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 py-6 sm:py-12 pb-28 lg:pb-12">
+        <div className="grid lg:grid-cols-2 gap-6 lg:gap-12">
+          <div className="-mx-3 sm:mx-0">
             <Swiper
               modules={[Navigation, Thumbs, Zoom]}
               navigation
               thumbs={{ swiper: thumbsSwiper && !thumbsSwiper.destroyed ? thumbsSwiper : null }}
               zoom
-              className="mb-4"
+              className="mb-3 sm:mb-4"
             >
               {images.map((img, i) => (
                 <SwiperSlide key={i}>
-                  <div className="swiper-zoom-container aspect-square">
+                  <div className="swiper-zoom-container aspect-[4/5] sm:aspect-square">
                     <img src={img.url} alt={img.alt || product.title} className="w-full h-full object-cover" />
                   </div>
                 </SwiperSlide>
@@ -127,9 +127,10 @@ const ProductDetail = () => {
             <Swiper
               modules={[Thumbs]}
               onSwiper={setThumbsSwiper}
-              spaceBetween={8}
-              slidesPerView={4}
+              spaceBetween={6}
+              slidesPerView={4.5}
               watchSlidesProgress
+              className="px-3 sm:px-0"
             >
               {images.map((img, i) => (
                 <SwiperSlide key={i} className="cursor-pointer">
@@ -139,46 +140,47 @@ const ProductDetail = () => {
             </Swiper>
           </div>
 
-          <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}>
-            <p className="text-xs text-primary tracking-widest uppercase mb-2">
+          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="px-0">
+            <p className="text-[10px] sm:text-xs text-primary tracking-widest uppercase mb-1 sm:mb-2">
               {product.subcategory}
             </p>
-            <h1 className="font-playfair text-3xl md:text-4xl text-dark mb-4">{product.title}</h1>
+            <h1 className="font-playfair text-2xl sm:text-3xl md:text-4xl text-dark mb-3 sm:mb-4 leading-snug">{product.title}</h1>
 
-            <div className="flex items-center gap-2 mb-4">
+            <div className="flex items-center gap-2 mb-3 sm:mb-4">
               <div className="flex">
                 {[...Array(5)].map((_, i) => (
                   <FiStar key={i} size={14} className={i < Math.round(product.rating) ? 'text-gold fill-gold' : 'text-secondary'} />
                 ))}
               </div>
-              <span className="text-sm text-dark/60">({product.reviewCount} reviews)</span>
+              <span className="text-xs sm:text-sm text-dark/60">({product.reviewCount} reviews)</span>
             </div>
 
-            <div className="flex items-center gap-3 mb-6">
-              <span className="font-poppins text-2xl font-medium">₹{product.price?.toLocaleString()}</span>
+            <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6 flex-wrap">
+              <span className="font-poppins text-xl sm:text-2xl font-medium">₹{product.price?.toLocaleString()}</span>
               {product.compareAtPrice && (
                 <>
-                  <span className="text-lg text-dark/40 line-through">₹{product.compareAtPrice?.toLocaleString()}</span>
-                  <span className="bg-accent text-white text-xs px-2 py-1">
+                  <span className="text-base sm:text-lg text-dark/40 line-through">₹{product.compareAtPrice?.toLocaleString()}</span>
+                  <span className="bg-accent text-white text-[10px] sm:text-xs px-2 py-1">
                     {product.discount || Math.round(((product.compareAtPrice - product.price) / product.compareAtPrice) * 100)}% OFF
                   </span>
                 </>
               )}
             </div>
 
-            <p className="font-cormorant text-lg text-dark/70 mb-8 leading-relaxed">
+            <p className="font-cormorant text-base sm:text-lg text-dark/70 mb-6 sm:mb-8 leading-relaxed">
               {product.shortDescription}
             </p>
 
             {product.colors?.length > 0 && (
-              <div className="mb-6">
+              <div className="mb-5 sm:mb-6">
                 <p className="text-sm font-medium mb-2">Color: {selectedColor}</p>
                 <div className="flex gap-2">
                   {product.colors.map((c) => (
                     <button
                       key={c.name}
+                      type="button"
                       onClick={() => setSelectedColor(c.name)}
-                      className={`w-8 h-8 rounded-full border-2 ${selectedColor === c.name ? 'border-primary' : 'border-secondary'}`}
+                      className={`w-9 h-9 sm:w-8 sm:h-8 rounded-full border-2 ${selectedColor === c.name ? 'border-primary' : 'border-secondary'}`}
                       style={{ backgroundColor: c.hex || '#D8C3A5' }}
                       title={c.name}
                     />
@@ -188,14 +190,15 @@ const ProductDetail = () => {
             )}
 
             {product.sizes?.length > 0 && (
-              <div className="mb-6">
+              <div className="mb-5 sm:mb-6">
                 <p className="text-sm font-medium mb-2">Size</p>
                 <div className="flex flex-wrap gap-2">
                   {product.sizes.map((size) => (
                     <button
                       key={size}
+                      type="button"
                       onClick={() => setSelectedSize(size)}
-                      className={`px-4 py-2 text-sm border ${selectedSize === size ? 'border-primary bg-primary text-white' : 'border-secondary hover:border-primary'}`}
+                      className={`min-w-[44px] min-h-[44px] px-3 sm:px-4 py-2 text-sm border ${selectedSize === size ? 'border-primary bg-primary text-white' : 'border-secondary hover:border-primary'}`}
                     >
                       {size}
                     </button>
@@ -204,34 +207,36 @@ const ProductDetail = () => {
               </div>
             )}
 
-            <div className="flex items-center gap-4 mb-8">
+            {/* Desktop add to cart */}
+            <div className="hidden lg:flex items-center gap-4 mb-8">
               <div className="flex items-center border border-secondary">
-                <button onClick={() => setQuantity(Math.max(1, quantity - 1))} className="p-3 hover:bg-secondary/30">
+                <button type="button" onClick={() => setQuantity(Math.max(1, quantity - 1))} className="p-3 hover:bg-secondary/30">
                   <FiMinus size={16} />
                 </button>
                 <span className="px-4 font-medium">{quantity}</span>
-                <button onClick={() => setQuantity(quantity + 1)} className="p-3 hover:bg-secondary/30">
+                <button type="button" onClick={() => setQuantity(quantity + 1)} className="p-3 hover:bg-secondary/30">
                   <FiPlus size={16} />
                 </button>
               </div>
-              <button onClick={handleAddToCart} className="btn-primary flex-1">Add to Cart</button>
-              <button className="p-3 border border-secondary hover:border-accent hover:text-accent transition-colors">
+              <button type="button" onClick={handleAddToCart} className="btn-primary flex-1">Add to Cart</button>
+              <button type="button" className="p-3 border border-secondary hover:border-accent hover:text-accent transition-colors">
                 <FiHeart size={20} />
               </button>
             </div>
 
-            <div className="flex gap-6 text-sm text-dark/60 mb-8">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 text-xs sm:text-sm text-dark/60 mb-6 sm:mb-8">
               <div className="flex items-center gap-2"><FiTruck /> Free shipping over ₹2,999</div>
               <div className="flex items-center gap-2"><FiShield /> Ethically handmade</div>
             </div>
 
-            <div className="border-t border-secondary/30 pt-6">
-              <div className="flex gap-6 border-b border-secondary/30 mb-4">
+            <div className="border-t border-secondary/30 pt-5 sm:pt-6">
+              <div className="flex gap-4 sm:gap-6 border-b border-secondary/30 mb-4 overflow-x-auto">
                 {['details', 'care', 'shipping'].map((tab) => (
                   <button
                     key={tab}
+                    type="button"
                     onClick={() => setActiveTab(tab)}
-                    className={`pb-2 text-sm tracking-wider uppercase ${activeTab === tab ? 'border-b-2 border-primary text-primary' : 'text-dark/60'}`}
+                    className={`pb-2 text-xs sm:text-sm tracking-wider uppercase whitespace-nowrap flex-shrink-0 ${activeTab === tab ? 'border-b-2 border-primary text-primary' : 'text-dark/60'}`}
                   >
                     {tab}
                   </button>
@@ -265,14 +270,35 @@ const ProductDetail = () => {
         </div>
 
         {related.length > 0 && (
-          <section className="mt-20">
+          <section className="mt-12 sm:mt-20">
             <h2 className="section-title">You May Also Like</h2>
             <p className="section-subtitle">Curated for you</p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6">
               {related.map((p, i) => <ProductCard key={p._id} product={p} index={i} />)}
             </div>
           </section>
         )}
+      </div>
+
+      {/* Sticky mobile add-to-cart */}
+      <div className="mobile-sticky-bar lg:hidden">
+        <div className="flex items-center gap-3 max-w-7xl mx-auto">
+          <div className="flex items-center border border-secondary flex-shrink-0">
+            <button type="button" onClick={() => setQuantity(Math.max(1, quantity - 1))} className="touch-target flex items-center justify-center">
+              <FiMinus size={16} />
+            </button>
+            <span className="px-2 font-medium text-sm min-w-[1.5rem] text-center">{quantity}</span>
+            <button type="button" onClick={() => setQuantity(quantity + 1)} className="touch-target flex items-center justify-center">
+              <FiPlus size={16} />
+            </button>
+          </div>
+          <button type="button" onClick={handleAddToCart} className="btn-primary flex-1 !min-h-[48px] text-xs">
+            Add · ₹{(product.price * quantity)?.toLocaleString()}
+          </button>
+          <button type="button" className="touch-target flex items-center justify-center border border-secondary flex-shrink-0" aria-label="Wishlist">
+            <FiHeart size={18} />
+          </button>
+        </div>
       </div>
     </>
   );

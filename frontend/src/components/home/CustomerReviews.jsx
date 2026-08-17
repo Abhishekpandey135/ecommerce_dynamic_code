@@ -10,20 +10,20 @@ const reviews = [
 
 const CustomerReviews = () => {
   return (
-    <section className="py-20 px-4 sm:px-6 bg-secondary/20">
+    <section className="py-10 sm:py-20 px-3 sm:px-6 bg-secondary/20">
       <div className="max-w-7xl mx-auto">
         <h2 className="section-title">What Our Customers Say</h2>
         <p className="section-subtitle">Stories from our community</p>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
           {reviews.map((review, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="card-luxury p-6"
+              transition={{ delay: Math.min(i * 0.08, 0.3) }}
+              className="card-luxury p-4 sm:p-6"
             >
               <div className="flex gap-1 mb-4">
                 {[...Array(5)].map((_, j) => (

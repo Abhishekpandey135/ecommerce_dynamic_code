@@ -31,7 +31,7 @@ const Login = () => {
       <div className="min-h-[70vh] flex items-center justify-center px-4 py-12">
         <div className="card-luxury p-8 w-full max-w-md">
           <div className="text-center mb-8">
-            <img src="/logo.png" alt="BohoBlockPrinted" className="h-16 mx-auto mb-4" />
+            <img src="/logo.png" alt="Maa Durga Collection" className="h-16 mx-auto mb-4" />
             <h1 className="font-playfair text-2xl">Welcome Back</h1>
             <p className="text-sm text-dark/60 mt-2">Sign in to your account</p>
           </div>

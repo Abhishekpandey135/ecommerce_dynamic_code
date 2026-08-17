@@ -11,12 +11,12 @@ const images = [
 
 const InstagramGallery = () => {
   return (
-    <section className="py-20 px-4 sm:px-6">
+    <section className="py-10 sm:py-20 px-3 sm:px-6">
       <div className="max-w-7xl mx-auto text-center">
         <h2 className="section-title">Follow Our Journey</h2>
-        <p className="section-subtitle">@bohoblockprinted</p>
+        <p className="section-subtitle">@maadurgacollection</p>
 
-        <div className="grid grid-cols-3 md:grid-cols-6 gap-2">
+        <div className="grid grid-cols-3 md:grid-cols-6 gap-1.5 sm:gap-2">
           {images.map((img, i) => (
             <motion.a
               key={i}

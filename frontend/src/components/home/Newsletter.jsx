@@ -16,15 +16,15 @@ const Newsletter = () => {
   };
 
   return (
-    <section className="py-20 px-4 sm:px-6">
+    <section className="py-12 sm:py-20 px-3 sm:px-6">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="max-w-3xl mx-auto text-center card-luxury p-12"
+        className="max-w-3xl mx-auto text-center card-luxury p-6 sm:p-12"
       >
-        <h2 className="font-playfair text-3xl text-dark mb-3">Join Our Community</h2>
-        <p className="font-cormorant text-lg text-dark/70 mb-8">
+        <h2 className="font-playfair text-2xl sm:text-3xl text-dark mb-2 sm:mb-3">Join Our Community</h2>
+        <p className="font-cormorant text-base sm:text-lg text-dark/70 mb-6 sm:mb-8">
           Be the first to discover new collections, exclusive offers, and artisan stories.
         </p>
         <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
@@ -35,7 +35,7 @@ const Newsletter = () => {
             placeholder="Enter your email"
             className="input-luxury flex-1"
           />
-          <button type="submit" className="btn-primary whitespace-nowrap">
+          <button type="submit" className="btn-primary whitespace-nowrap w-full sm:w-auto">
             Subscribe
           </button>
         </form>

@@ -17,37 +17,44 @@ const ProductSlider = ({ title, subtitle, products = [] }) => {
   const viewAllPath = viewAllPaths[title];
 
   return (
-    <section className="py-16 px-4 sm:px-6">
+    <section className="py-10 sm:py-16 px-3 sm:px-6">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-2">
-          <div>
-            <h2 className="section-title !mb-0">{title}</h2>
-            {subtitle && <p className="section-subtitle !mb-0 mt-2">{subtitle}</p>}
+        <div className="flex items-end justify-between gap-3 mb-4 sm:mb-8">
+          <div className="min-w-0">
+            <h2 className="section-title !mb-0 !text-left">{title}</h2>
+            {subtitle && (
+              <p className="section-subtitle !mb-0 !text-left mt-1 sm:mt-2 text-sm sm:text-lg">
+                {subtitle}
+              </p>
+            )}
           </div>
           {viewAllPath && (
-            <Link to={viewAllPath} className="text-sm tracking-widest uppercase text-primary hover:text-gold transition-colors text-center sm:text-right">
+            <Link
+              to={viewAllPath}
+              className="flex-shrink-0 text-[10px] sm:text-sm tracking-widest uppercase text-primary hover:text-gold transition-colors py-2"
+            >
               View All
             </Link>
           )}
         </div>
-        <div className="mb-8" />
 
         <Swiper
           modules={[Navigation, Pagination, Autoplay]}
-          spaceBetween={24}
-          slidesPerView={1.2}
+          spaceBetween={12}
+          slidesPerView={2.15}
           navigation
           pagination={{ clickable: true }}
           autoplay={{ delay: 5000, disableOnInteraction: false }}
           breakpoints={{
-            640: { slidesPerView: 2.2 },
-            768: { slidesPerView: 3 },
-            1024: { slidesPerView: 4 },
+            480: { slidesPerView: 2.3, spaceBetween: 14 },
+            640: { slidesPerView: 2.5, spaceBetween: 16 },
+            768: { slidesPerView: 3, spaceBetween: 20 },
+            1024: { slidesPerView: 4, spaceBetween: 24 },
           }}
-          className="!pb-12"
+          className="!pb-10 product-slider"
         >
           {products.map((product, i) => (
-            <SwiperSlide key={product._id || i}>
+            <SwiperSlide key={product._id || i} className="h-auto">
               <ProductCard product={product} index={i} />
             </SwiperSlide>
           ))}

@@ -31,7 +31,7 @@ const OrderSuccess = () => {
       <div className="max-w-xl mx-auto px-4 py-16 text-center">
         <div className="text-5xl mb-4">✓</div>
         <h1 className="font-playfair text-3xl text-gold mb-2">Order Confirmed!</h1>
-        <p className="font-cormorant text-lg text-dark/70 mb-6">Handcrafted With Soul — your order is on its way.</p>
+        <p className="font-cormorant text-lg text-dark/70 mb-6">Ethnic Wear · Divine Beauty — your order is on its way.</p>
 
         <div className="card-luxury p-6 text-left mb-8">
           <p className="text-sm text-dark/60">Order Number</p>

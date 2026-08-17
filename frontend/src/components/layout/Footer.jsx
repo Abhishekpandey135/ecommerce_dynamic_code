@@ -4,31 +4,31 @@ import { FaPinterestP } from 'react-icons/fa';
 
 const Footer = () => {
   return (
-    <footer className="bg-dark text-secondary mt-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+    <footer className="bg-dark text-secondary mt-12 sm:mt-20 mb-0">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12">
           <div>
-            <img src="/logo.png" alt="BohoBlockPrinted" className="h-20 mb-4 brightness-110" />
-            <p className="font-cormorant text-lg italic text-secondary/80">
-              Handcrafted With Soul
+            <img src="/logo.png" alt="Maa Durga Collection" className="h-16 sm:h-20 mb-4" />
+            <p className="font-cormorant text-base sm:text-lg italic text-secondary/80">
+              Ethnic Wear · Divine Beauty
             </p>
             <p className="text-sm mt-2 text-secondary/60">
-              Boho Clothing · Hand Block Print · Bohemian Fashion
+              Traditional · Festive · Everyday Ethnic
             </p>
             <p className="text-xs mt-3 text-secondary/50 leading-relaxed">
               Worldwide Shipping · Express Available · Processing 1–3 Business Days
             </p>
-            <div className="flex gap-4 mt-6">
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+            <div className="flex gap-3 mt-5">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="touch-target flex items-center justify-center hover:text-gold transition-colors" aria-label="Instagram">
                 <FiInstagram size={20} />
               </a>
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="touch-target flex items-center justify-center hover:text-gold transition-colors" aria-label="Facebook">
                 <FiFacebook size={20} />
               </a>
-              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" className="touch-target flex items-center justify-center hover:text-gold transition-colors" aria-label="Pinterest">
                 <FaPinterestP size={18} />
               </a>
-              <a href="mailto:hello@bohoblockprinted.com" className="hover:text-gold transition-colors">
+              <a href="mailto:hello@bohoblockprinted.com" className="touch-target flex items-center justify-center hover:text-gold transition-colors" aria-label="Email">
                 <FiMail size={20} />
               </a>
             </div>
@@ -81,7 +81,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-secondary/20 mt-12 pt-8 text-center text-sm text-secondary/50">
-          <p>&copy; {new Date().getFullYear()} BohoBlockPrinted. All rights reserved. Handcrafted With Soul.</p>
+          <p>&copy; {new Date().getFullYear()} Maa Durga Collection. All rights reserved. Ethnic Wear · Divine Beauty.</p>
         </div>
       </div>
     </footer>

@@ -42,9 +42,9 @@ const AdminLayout = () => {
       {/* Header */}
       <div className="px-5 py-5 border-b border-white/10">
         <Link to="/admin" className="flex items-center gap-3" onClick={() => setSidebarOpen(false)}>
-          <img src="/logo.png" alt="BohoBlockPrinted" className="h-11 w-11 object-contain rounded-sm bg-background/90 p-0.5 flex-shrink-0" />
+          <img src="/logo.png" alt="Maa Durga Collection" className="h-11 w-11 object-contain rounded-sm bg-background/90 p-0.5 flex-shrink-0" />
           <div className="min-w-0">
-            <p className="font-playfair text-sm text-gold leading-tight">BohoBlockPrinted</p>
+            <p className="font-playfair text-sm text-gold leading-tight">Maa Durga Collection</p>
             <p className="text-[10px] tracking-[0.2em] uppercase text-secondary/70">Admin Portal</p>
           </div>
         </Link>

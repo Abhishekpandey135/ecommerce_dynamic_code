@@ -25,14 +25,13 @@ export const ShippingPolicy = () => (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16">
       <h1 className="font-playfair text-4xl text-dark mb-4 text-center">Shipping Policy</h1>
       <p className="font-cormorant text-lg text-primary tracking-widest uppercase text-center mb-10">
-        Handcrafted With Soul — Delivered Worldwide
+        Ethnic Wear · Divine Beauty — Delivered Worldwide
       </p>
       <div className="font-cormorant text-lg text-dark/80 leading-relaxed space-y-6">
         <p>
-          At BohoBlockPrinted, we ship our boho clothing, hand block print apparel, resort wear,
-          beachwear, quilted jackets, cotton duvet covers, and handmade home decor to customers
-          around the world. Every order is carefully packed to preserve the beauty of our artisan
-          pieces.
+          At Maa Durga Collection, we ship our ethnic wear and traditional Indian clothing
+          to customers around the world. Every order is carefully packed to preserve the beauty
+          of our pieces.
         </p>
 
         <div className="card-luxury p-6 space-y-4 not-prose">
@@ -71,7 +70,7 @@ export const ShippingPolicy = () => (
 export const ReturnPolicy = () => (
   <PolicyPage seo={pageSEO.returns} title="Return Policy">
     <p>
-      We want you to love your boho clothing and handmade home decor. If something isn&apos;t quite right,
+      We want you to love your ethnic wear. If something isn&apos;t quite right,
       we accept returns within 14 days of delivery for unused items in original packaging with tags attached.
     </p>
     <p>
@@ -92,13 +91,13 @@ export const ReturnPolicy = () => (
 export const PrivacyPolicy = () => (
   <PolicyPage seo={pageSEO.privacy} title="Privacy Policy">
     <p>
-      BohoBlockPrinted respects your privacy and is committed to protecting your personal data.
+      Maa Durga Collection respects your privacy and is committed to protecting your personal data.
       Information collected during checkout, account registration, or newsletter signup is used solely
       for order processing, communication, and improving your shopping experience.
     </p>
     <p>
       We collect your name, email address, shipping address, phone number, and payment information
-      when you place an order for our boho clothing or home decor products.
+      when you place an order for our ethnic wear products.
     </p>
     <p>
       We do not sell or share your personal information with third parties except as necessary to
@@ -126,20 +125,19 @@ export const Wholesale = () => {
         <div className="text-center mb-12">
           <h1 className="font-playfair text-4xl text-dark mb-2">Wholesale Inquiry</h1>
           <p className="font-cormorant text-lg text-primary tracking-widest uppercase">
-            Partner with BohoBlockPrinted
+            Partner with Maa Durga Collection
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12">
           <div className="font-cormorant text-lg text-dark/80 leading-relaxed space-y-4">
             <p>
-              Interested in carrying BohoBlockPrinted in your boutique, resort store, or online shop?
-              We offer wholesale pricing on our full range of boho clothing, hand block print apparel,
-              resort wear, beachwear, quilted jackets, cotton duvet covers, and handmade home decor.
+              Interested in carrying Maa Durga Collection in your boutique or online shop?
+              We offer wholesale pricing on our full range of ethnic wear and traditional Indian clothing.
             </p>
             <p>
-              Our artisan-made pieces resonate with customers who value bohemian fashion, ethical
-              craftsmanship, and indian block print heritage. Minimum order quantities apply.
+              Our pieces resonate with customers who value tradition, quality craftsmanship,
+              and divine beauty. Minimum order quantities apply.
             </p>
             <p>
               Email us at wholesale@bohoblockprinted.com or fill out the form and we&apos;ll get back to you

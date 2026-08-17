@@ -1,84 +1,84 @@
 export const SITE_KEYWORDS =
-  'boho clothing, hand block print, cotton kaftan, bohemian fashion, beachwear, resort wear, handmade home decor, indian block print, quilted jacket, cotton duvet cover';
+  'maa durga collection, ethnic wear, divine beauty, indian ethnic wear, traditional clothing, handcrafted ethnic fashion, women ethnic wear, festive wear';
 
-export const SITE_NAME = 'BohoBlockPrinted';
-export const SITE_TAGLINE = 'Handcrafted With Soul';
+export const SITE_NAME = 'Maa Durga Collection';
+export const SITE_TAGLINE = 'Ethnic Wear · Divine Beauty';
 
 export const pageSEO = {
   home: {
-    title: 'BohoBlockPrinted - Luxury Handcrafted Block Print Clothing & Home Decor',
+    title: 'Maa Durga Collection - Ethnic Wear · Divine Beauty',
     description:
-      'Discover luxury boho clothing, hand block print cotton kaftans, bohemian fashion beachwear, resort wear, quilted jackets, cotton duvet covers, and handmade home decor. Ethically crafted in India.',
+      'Discover Maa Durga Collection — premium ethnic wear crafted with devotion. Traditional Indian clothing, festive wear, and divine beauty for every occasion.',
     keywords: SITE_KEYWORDS,
     url: '/',
   },
   shop: {
     title: 'Shop',
     description:
-      'Browse our collection of boho clothing and handmade home decor. Cotton kaftans, resort wear, beachwear, indian block print quilts, duvet covers, and more.',
+      'Browse our collection of ethnic wear and traditional Indian clothing. Festive wear, everyday ethnic fashion, and more from Maa Durga Collection.',
     keywords: SITE_KEYWORDS,
     url: '/shop',
   },
   newArrivals: {
     title: 'New Arrivals',
     description:
-      'Shop the latest new arrivals in boho clothing and hand block print home decor. Fresh cotton kaftans, resort wear, beachwear, and artisan pieces from Jaipur.',
+      'Shop the latest new arrivals from Maa Durga Collection. Fresh ethnic wear and traditional pieces crafted with devotion.',
     keywords: SITE_KEYWORDS,
     url: '/new-arrivals',
   },
   bestSellers: {
     title: 'Best Sellers',
     description:
-      'Explore our best-selling boho clothing and block print favorites. Customer-loved cotton kaftans, quilted jackets, cotton duvet covers, and bohemian fashion essentials.',
+      'Explore our best-selling ethnic wear favorites from Maa Durga Collection. Customer-loved traditional clothing and festive essentials.',
     keywords: SITE_KEYWORDS,
     url: '/best-sellers',
   },
   about: {
     title: 'About Us',
     description:
-      'Learn about BohoBlockPrinted — our heritage in indian block print, ethical craftsmanship, and passion for bohemian fashion, resort wear, and handmade home decor.',
+      'Learn about Maa Durga Collection — our passion for ethnic wear, traditional craftsmanship, and divine beauty in every piece.',
     keywords: SITE_KEYWORDS,
     url: '/about',
   },
   contact: {
     title: 'Contact Us',
     description:
-      'Get in touch with BohoBlockPrinted for questions about boho clothing, hand block print orders, wholesale inquiries, or customer support.',
+      'Get in touch with Maa Durga Collection for questions about ethnic wear orders, wholesale inquiries, or customer support.',
     keywords: SITE_KEYWORDS,
     url: '/contact',
   },
   wholesale: {
     title: 'Wholesale Inquiry',
     description:
-      'Partner with BohoBlockPrinted for wholesale boho clothing, hand block print apparel, resort wear, and handmade home decor. Minimum order quantities apply.',
+      'Partner with Maa Durga Collection for wholesale ethnic wear and traditional Indian clothing. Minimum order quantities apply.',
     keywords: SITE_KEYWORDS,
     url: '/wholesale',
   },
   shipping: {
     title: 'Shipping Policy',
     description:
-      'Worldwide shipping on boho clothing and handmade home decor. Express shipping available. Processing time 1–3 business days. Free shipping on orders above ₹2,999.',
+      'Worldwide shipping on ethnic wear from Maa Durga Collection. Express shipping available. Processing time 1–3 business days. Free shipping on orders above ₹2,999.',
     keywords: `${SITE_KEYWORDS}, worldwide shipping, express shipping`,
     url: '/shipping-policy',
   },
   returns: {
     title: 'Return Policy',
     description:
-      'Return policy for BohoBlockPrinted boho clothing and home decor. 14-day returns on unused items in original packaging.',
+      'Return policy for Maa Durga Collection ethnic wear. 14-day returns on unused items in original packaging.',
     keywords: SITE_KEYWORDS,
     url: '/return-policy',
   },
   privacy: {
     title: 'Privacy Policy',
     description:
-      'Privacy policy for BohoBlockPrinted. How we protect your personal data when you shop for boho clothing and handmade home decor.',
+      'Privacy policy for Maa Durga Collection. How we protect your personal data when you shop for ethnic wear.',
     keywords: SITE_KEYWORDS,
     url: '/privacy-policy',
   },
   trackOrder: {
     title: 'Track Your Order',
     description:
-      'Track your BohoBlockPrinted order. Enter your order number and email to see shipping status for your hand block print clothing and home decor.',
+      'Track your Maa Durga Collection order. Enter your order number and email to see shipping status.',
     keywords: SITE_KEYWORDS,
     url: '/track-order',
   },
